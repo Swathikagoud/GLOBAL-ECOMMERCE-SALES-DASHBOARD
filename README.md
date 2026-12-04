@@ -34,5 +34,6 @@ KISTAPURAM SWATHIKA
 Project: Global E-commerce Sales Dashboard
 Domain: Data Analytics
 Tool: Power BI
+
 9.SCREENSHOT:
 https://github.com/Swathikagoud/GLOBAL-ECOMMERCE-SALES-DASHBOARD/blob/main/SCREENSHOT%20OF%20THE%20DASHBOARD.png
